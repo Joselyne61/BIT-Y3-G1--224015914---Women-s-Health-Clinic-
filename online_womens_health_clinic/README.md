@@ -44,7 +44,7 @@ FEATURES
 - Prepared SQL statements, password hashing, output escaping and CSRF checks
 
 # DEMO VIDEO
-youtube: https://youtu.be/iIK2tOIVoYo
+youtube:https://youtu.be/mmN7myWljXg?si=6UT9jqcakorl_mPK
 
 
 SAFETY / PROJECT LIMITATIONS
