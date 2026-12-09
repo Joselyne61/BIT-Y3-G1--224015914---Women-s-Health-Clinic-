@@ -43,6 +43,8 @@ FEATURES
 - Admin-only user management (create doctor/staff/admin accounts)
 - Prepared SQL statements, password hashing, output escaping and CSRF checks
 
+# DEMO VIDEO
+youtube: https://youtu.be/3vjq5fSCFEA
 SAFETY / PROJECT LIMITATIONS
 This is an educational starter application, not a certified clinical system.
 Use fictional test data only. Do not enter real patient or pregnancy information.
